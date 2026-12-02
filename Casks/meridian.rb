@@ -13,14 +13,14 @@ cask "meridian" do
   end
 
   auto_updates true
-  depends_on macos: ">= :golden_gate"
+  depends_on macos: :golden_gate
 
   app "Meridian.app"
 
   zap trash: [
     "~/Library/Application Support/io.github.bioinfo.meridian*",
-    "~/Library/Application Support/Meridian",
     "~/Library/Application Support/Meridian Tour",
+    "~/Library/Application Support/Meridian",
     "~/Library/Caches/io.github.bioinfo.meridian",
     "~/Library/HTTPStorages/io.github.bioinfo.meridian",
     "~/Library/Preferences/io.github.bioinfo.meridian.plist",
