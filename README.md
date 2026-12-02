@@ -1,7 +1,7 @@
-# Homebrew tap for Meridian
+# BioInfo Homebrew tap
 
-```sh
-brew install --cask bioinfo/meridian/meridian
-```
+| App | Install |
+|---|---|
+| [Meridian](https://github.com/BioInfo/meridian-releases) | `brew install --cask bioinfo/tap/meridian` |
 
-Meridian updates itself through Sparkle once installed. Releases: https://github.com/BioInfo/meridian-releases
+The apps update themselves once installed, so `brew upgrade` leaves them alone.
