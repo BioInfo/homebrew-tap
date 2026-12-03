@@ -1,6 +1,6 @@
 cask "headroom" do
-  version "1.6.9"
-  sha256 "be70be2eb340c0242ed3f4438aca507f7f88807da54762d71565d66c68e45027"
+  version "1.6.10"
+  sha256 "3a5181f8a47ba97bf9a89969cf0b2ffccec58ec57c6e83471016b08f477fd0ad"
 
   url "https://github.com/BioInfo/headroom/releases/download/v#{version}/Headroom-#{version}.zip"
   name "Headroom"
