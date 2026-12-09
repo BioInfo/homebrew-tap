@@ -1,6 +1,6 @@
 cask "meridian" do
-  version "0.9.5"
-  sha256 "1c104767f4b763a0769b736b0a56aca2652ea8e589f6fd07cf909b1dcf00e70c"
+  version "0.9.6"
+  sha256 "e5e8743278781708e015c0495d693183dceecf84a2f1dc57d81ce0320e6edcd6"
 
   url "https://github.com/BioInfo/meridian-releases/releases/download/v#{version}/Meridian-#{version}.dmg"
   name "Meridian"
