@@ -10,3 +10,7 @@ Install my Mac apps with [Homebrew](https://brew.sh).
 Both apps update themselves, so `brew upgrade` skips them.
 
 To remove one along with its settings and saved data: `brew uninstall --zap --cask headroom` (or `meridian`).
+
+## License
+
+MIT, for the files in this tap. Each app has its own license.
